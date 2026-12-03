@@ -1,13 +1,13 @@
 #from dotenv import load_dotenv
-#from langchain_openai import ChatOpenAI
 
 #load_dotenv()
 
+from langchain_openai import ChatOpenAI
 chat_model = ChatOpenAI(model="gpt-4o-mini")
 
-subject = "AI"
-result = chat_model.invoke("AI에 대한 시를써줘.")
-print(result.content)
+#subject = "AI"
+#result = chat_model.invoke("AI에 대한 시를써줘.")
+#print(result.content)
 
 import streamlit as st
 
